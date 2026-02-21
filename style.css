@@ -1,0 +1,20 @@
+.hero-bg {
+ 
+  background-size: cover;
+  background-position: center;
+}
+
+.video-bg-1, .video-bg-2, .video-bg-3{
+ 
+  background-size: cover;
+  background-position: center;
+}
+
+
+[data-aos] {
+  pointer-events: none;
+}
+
+.aos-animate {
+  pointer-events: auto;
+}
